@@ -54,6 +54,12 @@ export type RelatedEntity = {
   subtitulo: string;
   portada?: ImageType;
 };
+
+export type EntitySearchItem = Pick<
+  EntityListItem,
+  "id" | "slug" | "nombre" | "subtitulo" | "portada"
+>;
+
 export type ImageFormat = {
   name: string;
   hash: string;

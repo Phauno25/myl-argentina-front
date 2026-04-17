@@ -1,7 +1,6 @@
 "use client";
 import { AlertTriangle, Flame, MapPin, Bookmark } from "lucide-react";
 import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
 import { EntityType } from "@/types/types";
 import Link from "next/link";
 import loadMediaPath from "@/utils/loadMediaPath";
@@ -217,8 +216,6 @@ const EntityDetail = ({ entity }: { entity: EntityType }) => {
           </div>
         </div>
       </div>
-
-      <Footer />
     </div>
   );
 };

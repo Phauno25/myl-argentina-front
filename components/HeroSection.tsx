@@ -5,8 +5,7 @@ const HeroSection = () => {
     <section className="relative h-screen flex items-end justify-start overflow-hidden">
       <div className="absolute inset-0">
         <img src="/img/hero-bg.jpg" alt="Pampa nocturna con niebla verde" className="w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-linear-to-t from-background via-background/60 to-transparent" />
-        <div className="absolute inset-0 bg-linear-to-r from-background/80 to-transparent" />
+        <div className="absolute inset-0 bg-linear-to-t from-background via-background/40 to-transparent" />
       </div>
 
       <div className="relative container mx-auto px-4 pb-24 md:pb-32">
